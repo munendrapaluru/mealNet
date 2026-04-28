@@ -1,0 +1,9 @@
+{
+  "name": "MealNet - HungerHero",
+  "description": "A food rescue platform connecting restaurants with heroes to minimize food waste.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
